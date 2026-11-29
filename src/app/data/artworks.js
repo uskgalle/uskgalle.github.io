@@ -507,6 +507,20 @@ export const artworks = [
     "filename": "2.webp",
     "id": "USKG34-2",
     "title": "Galle Fort shop"
+  },
+  {
+    "description": "Galle Lighthouse & Clock Tower and church : Iconic coastal and colonial landmarks standing above the fort and nearby entrance.",
+    "event": "",
+    "filename": "1.jpeg",
+    "id": "USKG36-1",
+    "title": "Notable landmarks of Galle"
+  },
+  {
+    "description": "Galle Lighthouse & Clock Tower and church : Iconic coastal and colonial landmarks standing above the fort and nearby entrance.",
+    "event": "",
+    "filename": "2.jpeg",
+    "id": "USKG36-2",
+    "title": "Notable landmarks of Galle"
   }
 ];
 
