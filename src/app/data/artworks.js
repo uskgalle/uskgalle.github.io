@@ -521,6 +521,13 @@ export const artworks = [
     "filename": "2.webp",
     "id": "USKG36-2",
     "title": "Notable landmarks of Galle"
+  },
+  {
+    "description": "Drawn during Astrid's People in the City session at Sketch Meet-Up #6.",
+    "event": "meet-up-06",
+    "filename": "1.webp",
+    "id": "USKG22-1",
+    "title": "People in the city"
   }
 ];
 
