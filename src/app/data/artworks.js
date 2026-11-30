@@ -528,6 +528,20 @@ export const artworks = [
     "filename": "1.webp",
     "id": "USKG22-1",
     "title": "People in the city"
+  },
+  {
+    "description": "Drawn during Astrid's People in the City session at Sketch Meet-Up #6.",
+    "event": "meet-up-06",
+    "filename": "7.webp",
+    "id": "USKG26-7",
+    "title": "People in the city"
+  },
+  {
+    "description": "Drawn during Astrid's People in the City session at Sketch Meet-Up #6.",
+    "event": "meet-up-06",
+    "filename": "8.webp",
+    "id": "USKG26-8",
+    "title": "People in the city"
   }
 ];
 
